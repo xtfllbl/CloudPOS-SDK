@@ -168,7 +168,7 @@
     * [Q3 PDA Terminal Barcode Scanner](faq/other-development/q3-pda-terminal-barcode-scanner.md)
     * [Get K1 Demo](faq/other-development/get-k1-demo.md)
     * [Transactional Writes & Auto Backup](faq/other-development/transactional-writes-and-auto-backup.md)
-    * [Known JobScheduler Platform Issues and Best Practices](faq/other-development/known-jobscheduler-platform-issues-and-best-practices.md)
+    * [JobScheduler Issues & Best Practices](faq/other-development/jobscheduler-issues-and-best-practices.md)
   * [Key Injection](faq/key-injection/README.md)
     * [Inject Test Keys Remotely](faq/key-injection/inject-test-keys-remotely.md)
     * [Understand DUKPT](faq/key-injection/understand-dukpt.md)
