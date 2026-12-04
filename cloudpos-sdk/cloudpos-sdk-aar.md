@@ -6,12 +6,13 @@ Welcome to the CloudPOS SDK AAR documentation! This guide provides information o
 
 ### Getting Started
 
-Please read [the latest API Specs](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.18JavaDoc.zip) for the latest method descriptions.
+Please read [the latest API Specs](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.24JavaDoc.zip) for the latest method descriptions.
 
 To ensure optimal performance and compatibility, it is essential to use the latest CloudPOS SDK AAR version. The table below lists recent releases, including download links and release dates:
 
 | Version  | Download                                                                                    | Release Time |
 | -------- | ------------------------------------------------------------------------------------------- | ------------ |
+| 1.8.4.24 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.24_Standard.aar)  | 2026-12-04   |
 | 1.8.4.18 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.18_Standard.aar)  | 2026-11-11   |
 | 1.8.4.6  | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.6_Standard.aar)   | 2026-10-16   |
 | 1.8.3.13 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.3.13_Standard.aar)  | 2026-09-24   |
@@ -66,6 +67,12 @@ Note: For older versions, please contact WizarPOS.&#x20;
 The CloudPOS SDK AAR version number follows the format: Major.Minor.Stage.Build. The main version is updated for architectural changes, the minor version annually, the stage version monthly, and the build version for feature additions or bug fixes.
 
 ### Change History
+
+**1.8.4.24**
+
+* **New: Added the `queryStatusAll` method.New: Added the `queryStatusAll` method..**
+* **Fix: `setTextOnLockScreen("")` threw error -7, and an empty string could not clear the lock screen text.**
+* **Fix: Added the `clearLockTaskAllowedPackages` method; deprecated `cleanLockTaskAllowedPackages`.**
 
 **1.8.4.18**
 
