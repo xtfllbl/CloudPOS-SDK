@@ -47,3 +47,7 @@
 32770 
 32769 
 ```
+
+{% hint style="info" %}
+If the displayed error code falls outside the previously described range, it indicates a composite trigger. Please try to recover the trigger first. If it cannot be reovered, please contact technical support.
+{% endhint %}
