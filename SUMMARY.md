@@ -166,7 +166,7 @@
     * [Get POS SN](faq/other-development/get-pos-sn.md)
     * [UPT development-related](faq/other-development/upt-development-related.md)
     * [Q3 PDA Terminal Barcode Scanner](faq/other-development/q3-pda-terminal-barcode-scanner.md)
-    * [Get K1 Demo](faq/other-development/get-k1-demo.md)
+    * [Presentation Demo](faq/other-development/presentation-demo.md)
     * [Transactional Writes & Auto Backup](faq/other-development/transactional-writes-and-auto-backup.md)
     * [JobScheduler Issues & Best Practices](faq/other-development/jobscheduler-issues-and-best-practices.md)
   * [Key Injection](faq/key-injection/README.md)
