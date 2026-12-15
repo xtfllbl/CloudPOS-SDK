@@ -6,6 +6,8 @@
 
 [Media playback should use the Android API, consistent with all our other models](https://developer.android.com/reference/android/media/MediaPlayer)
 
+[Q2Pro presentation demo](https://github.com/SmartPOSSamples/SecondaryDisplayDemo.git)
+
 ### Secondary Display Compatibility
 
 The previous firmware on the Q2Pro and Q1K supports the CloudPOS SDK. Future firmware and other terminals with a secondary display will all support the Android API (`DisplayManager`).
@@ -23,8 +25,3 @@ else // use CloudPOS SDK
 {% endcode %}
 
 For other terminals, no check is needed—just use the Android API directly.
-
-{% hint style="info" %}
-
-{% endhint %}
-
