@@ -1,3 +1,7 @@
+---
+description: This is only for the old model which has the Soft SIM Settings menu.
+---
+
 # Check eSIM Status
 
 To check the status of an embedded SIM (e-SIM) on your WizarPOS terminal, follow these steps:
