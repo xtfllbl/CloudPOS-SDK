@@ -12,7 +12,7 @@ MDB\_Version\_4-3
 
 **Exceptions:** All methods throw `DeviceException` when communication fails, parameters are invalid, or the device is not ready.
 
-Refer to the [interface documentation ](https://ftp.wizarpos.com/techsupport/software/ExtBoardDevice_MDB_Methods_Guide.pdf)for details.
+Refer to the [interface documentation ](https://ftp.wizarpos.com/techsupport/software/ExtBoardDevice_MDB_Methods_Guide_Java_261218.pdf)for details.
 
 #### **Demo (`ExtBoardDevice`)**
 
