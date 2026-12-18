@@ -6,13 +6,13 @@ Welcome to the CloudPOS SDK AAR documentation! This guide provides information o
 
 ### Getting Started
 
-Please read [the latest API Specs](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.24JavaDoc.zip) for the latest method descriptions.
+Please read [the latest API Specs](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.26JavaDoc.zip) for the latest method descriptions.
 
 To ensure optimal performance and compatibility, it is essential to use the latest CloudPOS SDK AAR version. The table below lists recent releases, including download links and release dates:
 
 | Version  | Download                                                                                    | Release Time |
 | -------- | ------------------------------------------------------------------------------------------- | ------------ |
-| 1.8.4.24 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.24_Standard.aar)  | 2026-12-04   |
+| 1.8.4.26 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.26_Standard.aar)  | 2026-12-18   |
 | 1.8.4.18 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.18_Standard.aar)  | 2026-11-11   |
 | 1.8.4.6  | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.4.6_Standard.aar)   | 2026-10-16   |
 | 1.8.3.13 | [CloudPOS SDK AAR](https://ftp.wizarpos.com/device/java/cloudpossdkV1.8.3.13_Standard.aar)  | 2026-09-24   |
@@ -68,11 +68,13 @@ The CloudPOS SDK AAR version number follows the format: Major.Minor.Stage.Build.
 
 ### Change History
 
-**1.8.4.24**
+**1.8.4.26**
 
 * **New: Added the `queryStatusAll` method.New: Added the `queryStatusAll` method..**
 * **Fix: `setTextOnLockScreen("")` threw error -7, and an empty string could not clear the lock screen text.**
 * **Fix: Added the `clearLockTaskAllowedPackages` method; deprecated `cleanLockTaskAllowedPackages`.**
+* **Fix: Certain methods in `SerialPortDevice` now support concurrent access.**
+* **New: Added `cancelMDBSession`, `setCashlessMaxTimeout`, and `getCashlessMaxTimeout` methods to `ExtBoardDevice`.**
 
 **1.8.4.18**
 
